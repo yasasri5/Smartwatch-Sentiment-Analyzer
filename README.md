@@ -132,11 +132,11 @@ Predicted sentiment is displayed
 
 👨‍👩‍👧‍👦 Contributors
 
+Yasasri Amudalapalli
 Sarvani Gogireddy
 Mahathi Popuri
 Neelima Lakshmisetti
-Yasasri
-Lahari
+Lahari Bommasani
 
 
 🔮 Future Enhancements
@@ -158,8 +158,9 @@ classical methods while also showing the importance of baseline approaches
 such as Logistic Regression.
 
 ##Contribution:
+-Yasasri
 -Neelima
 -Sarvani
 -Mahathi
 -Lahari
--Yashasri
+
